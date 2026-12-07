@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+# Built app: attached to GitHub Releases instead of committed
+d4sd Downloader.app/
+*.zip
